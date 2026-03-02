@@ -11,9 +11,16 @@
       <button @click="visible = !visible">
         {{ visible ? 'Ocultar mensaje' : 'Mostrar mensaje' }}
       </button>
-      <p v-show="visible" style="margin-top: 12px; color: #42b883; font-weight: bold;">
-        👋 ¡Este mensaje está controlado con v-show!
-      </p>
+      <div v-show="visible" style="margin-top: 12px; text-align: center;">
+        <img 
+          src="/pedro-raccoon-raccoon.gif" 
+          alt="Saludo" 
+          style="width: 120px; border-radius: 10px;"
+        />
+        <p style="color: #42b883; font-weight: bold; margin-top: 8px;">
+           ¡Este mensaje está controlado con v-show!
+        </p>
+      </div>
     </div>
   </div>
 </template>
